@@ -1,0 +1,11 @@
+haz_env/
+augmented/
+models/
+raw_images/
+results/
+data/
+notebooks/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/

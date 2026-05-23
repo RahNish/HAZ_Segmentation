@@ -1,0 +1,37 @@
+# HAZ Segmentation — Python Dependencies
+# Python 3.9+ recommended
+# Install with: pip install -r requirements.txt
+#
+# Note: PyTorch installation depends on your platform.
+# For Apple Silicon (MPS): pip install torch torchvision
+# For CUDA GPU:            pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+# For CPU only:            pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+
+# Core deep learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Segmentation architectures
+segmentation-models-pytorch>=0.3.3
+
+# Image augmentation
+albumentations>=1.3.0
+
+# Image processing
+Pillow>=9.0.0
+opencv-python>=4.7.0
+
+# Numerical computing
+numpy>=1.23.0
+
+# Plotting
+matplotlib>=3.7.0
+
+# Metrics
+scikit-learn>=1.2.0
+
+# Progress bar
+tqdm>=4.65.0
+
+# Annotation tool
+labelme>=5.0.0
