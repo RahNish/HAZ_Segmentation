@@ -100,12 +100,12 @@ The dataset consists of 27 optical micrographs of machined steel specimens, spli
 
 **Segmentation classes:**
 
-| Class | Pixel Value | Description |
+| Class | Pixel Value 
 |---|---|---|
-| Background | 0 | Mounting resin |
-| White layer | 1 | Re-hardened surface layer |
-| Dark HAZ | 2 | Over-tempered martensite |
-| Base metal | 3 | Unaffected bulk material |
+| Background | 0 
+| White layer | 1 
+| Dark HAZ | 2 
+| Base metal | 3 
 
 ---
 
